@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="NLP">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080612"/><stop offset=".55" stop-color="#19052e"/><stop offset="1" stop-color="#061b35"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#00B4D8" stop-opacity=".35"/><stop offset="1" stop-color="#00B4D8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1000" height="320" rx="24" fill="url(#bg)"/>
+<circle cx="780" cy="160" r="230" fill="url(#glow)"/>
+<path d="M0 280 Q250 210 470 290 T1000 250" fill="none" stroke="#00B4D8" stroke-opacity=".25" stroke-width="2"/>
+<text x="70" y="135" fill="#ffffff" font-family="Arial,sans-serif" font-size="39" font-weight="700">NLP</text>
+<text x="72" y="180" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="20">Make language computable</text>
+<rect x="72" y="215" width="115" height="5" rx="3" fill="#00B4D8"/>
+<rect x="650" y="100" width="210" height="140" rx="12" fill="#111827" stroke="#00B4D8" stroke-width="3"/>
+<path d="M675 130 H800" stroke="#00B4D8" stroke-width="6" stroke-linecap="round"/>
+<path d="M675 155 H830" stroke="#64748b" stroke-width="6" stroke-linecap="round"/>
+<path d="M675 180 H800" stroke="#00B4D8" stroke-width="6" stroke-linecap="round"/>
+<path d="M675 205 H830" stroke="#64748b" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,16 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080612,35:240046,70:5A189A,100:0077B6&text=ROHIT%20KUMAR&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20MACHINE%20LEARNING%20%7C%20PYTHON&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Rohit Kumar - Data Science and Machine Learning"/>
+<img src="assets/visual-01.svg" width="100%" alt="Rohit Kumar - Data Science"/>
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=9D4EDD&center=true&vCenter=true&width=780&lines=Welcome+to+my+GitHub+Profile;Data+Science+%7C+Machine+Learning;Python+%7C+SQL+%7C+Deep+Learning;Turning+Data+into+Insights" alt="Animated introduction"/>
-</a>
+<img src="assets/data-stream.gif" width="90%" alt="Animated data stream"/>
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=9D4EDD&center=true&vCenter=true&width=760&lines=Data+Science+%7C+Machine+Learning;Python+%7C+SQL+%7C+Deep+Learning;Turning+Data+into+Insights" alt="Animated profile tagline"/>
 
-<a href="https://github.com/rohit-profile">
-  <img src="https://img.shields.io/badge/GitHub-rohit--profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
-</a>
+<a href="https://github.com/rohit-profile"><img src="https://img.shields.io/badge/GitHub-rohit--profile-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
 <img src="https://komarev.com/ghpvc/?username=rohit-profile&style=for-the-badge&color=7B2CBF&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
@@ -19,147 +15,211 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Rohit Kumar**, an aspiring Data Scientist and Machine Learning enthusiast interested in turning raw data into useful insights and practical solutions.
+Hi, I'm **Rohit Kumar** — an aspiring Data Scientist and Machine Learning enthusiast. I enjoy working across the data lifecycle: collecting and cleaning data, exploring patterns, building predictive models, evaluating results, and communicating insights.
 
-- 📊 Exploratory Data Analysis (EDA) and data visualization
+<img align="right" width="270" src="assets/neural-network.gif" alt="Animated neural network"/>
+
+- 📊 Exploratory Data Analysis and statistical thinking
 - 🐍 Python programming and data manipulation
-- 🤖 Machine Learning model development
+- 🗄️ SQL, joins, aggregations and relational data
+- 🤖 Supervised and unsupervised Machine Learning
 - 🧠 Deep Learning and Computer Vision
-- 📈 Predictive analytics and business insights
-- 🚀 Building practical, portfolio-focused projects
-
-<img align="right" width="280" alt="Coding animation" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
-
-### Current Focus
-
-- Strengthening Python, SQL and statistics
-- Practicing regression, classification and clustering
-- Learning model evaluation and deployment
-- Building end-to-end Data Science projects
+- 📈 Data visualization and dashboard storytelling
+- 🔬 Model evaluation, validation and feature engineering
+- 🚀 Learning to deploy data applications
 
 <br clear="right"/>
 
 ---
 
-## 🧰 Technical Skills
+## 🧭 Data Science Toolkit
 
-### Programming
-<img src="https://skillicons.dev/icons?i=python,mysql&theme=dark" alt="Python and MySQL"/>
 
-### Data Analysis and Visualization
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+### Programming & Querying
 
-### Machine Learning and Deep Learning
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+<img src="assets/visual-02.svg" width="100%" alt="Programming & Querying"/>
 
-### Tools
-<img src="https://skillicons.dev/icons?i=git,github,vscode,flask,jupyter&theme=dark" alt="Development tools"/>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+
+### Data Wrangling & Statistics
+
+<img src="assets/visual-04.svg" width="100%" alt="Data Wrangling & Statistics"/>
+
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white) ![Statsmodels](https://img.shields.io/badge/Statsmodels-3A6EA5?style=for-the-badge) ![EDA](https://img.shields.io/badge/EDA-6A0DAD?style=for-the-badge) ![Feature Engineering](https://img.shields.io/badge/Feature_Engineering-5A189A?style=for-the-badge)
+
+
+### Machine Learning
+
+<img src="assets/visual-08.svg" width="100%" alt="Machine Learning"/>
+
+
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge) ![Regression](https://img.shields.io/badge/Regression-4361EE?style=for-the-badge) ![Classification](https://img.shields.io/badge/Classification-7B2CBF?style=for-the-badge) ![Clustering](https://img.shields.io/badge/Clustering-0077B6?style=for-the-badge) ![Model Evaluation](https://img.shields.io/badge/Model_Evaluation-264653?style=for-the-badge) ![Cross Validation](https://img.shields.io/badge/Cross_Validation-5A189A?style=for-the-badge)
+
+
+### Deep Learning & Computer Vision
+
+<img src="assets/visual-15.svg" width="100%" alt="Deep Learning & Computer Vision"/>
+
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![CNN](https://img.shields.io/badge/CNN-7B2CBF?style=for-the-badge) ![Neural Networks](https://img.shields.io/badge/Neural_Networks-0077B6?style=for-the-badge) ![Image Processing](https://img.shields.io/badge/Image_Processing-4361EE?style=for-the-badge)
+
+
+### Visualization & BI
+
+<img src="assets/visual-20.svg" width="100%" alt="Visualization & BI"/>
+
+
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Dashboarding](https://img.shields.io/badge/Dashboarding-240046?style=for-the-badge)
+
+
+### Apps, APIs & Deployment
+
+<img src="assets/visual-18.svg" width="100%" alt="Apps, APIs & Deployment"/>
+
+
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-00897B?style=for-the-badge) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+
+---
+
+## 🔬 Data Science Workflow
+
+<div align="center">
+<img src="assets/visual-05.svg" width="100%" alt="Exploratory data analysis"/>
+<img src="assets/analytics-build.gif" width="90%" alt="Animated analytics chart"/>
+</div>
+
+| Stage | What I focus on |
+|---|---|
+| 01 · Problem framing | Define the business question, target and success criteria |
+| 02 · Data acquisition | Understand sources, schemas and data quality |
+| 03 · Data preparation | Handle missing values, duplicates, outliers and types |
+| 04 · EDA | Explore distributions, relationships and patterns |
+| 05 · Feature engineering | Encode, scale and create useful features |
+| 06 · Modeling | Establish baselines and compare suitable algorithms |
+| 07 · Evaluation | Use appropriate metrics and validation strategies |
+| 08 · Communication | Explain findings with clear charts and recommendations |
+| 09 · Deployment | Package useful models into applications or APIs |
 
 ---
 
 ## 🚀 Featured Projects
 
-> Replace each `YOUR-REPOSITORY` link with the real repository URL when that project is uploaded. The project names below describe portfolio projects; add only projects you have actually built.
+> Project descriptions are portfolio summaries. Add repository links and screenshots only after the corresponding project is published.
 
-### 1. 💻 Laptop Price Prediction
-**Python · Pandas · Scikit-learn · Gradient Boosting**
-- Data cleaning, preprocessing and categorical encoding.
-- Regression model for estimating laptop prices.
-- Feature engineering and model evaluation.
+### 01 · 💻 Laptop Price Prediction
+<img src="assets/visual-08.svg" width="100%" alt="Regression project visual"/>
+**Regression · Gradient Boosting · Python**
+- Prepare laptop specifications and clean inconsistent records.
+- Encode categorical features and build a regression pipeline.
+- Compare predictions with suitable regression metrics.
+- Explain which product features influence estimated prices.
 
-### 2. 📉 Customer Churn Prediction
-**Python · Pandas · Scikit-learn · Matplotlib**
-- Customer behaviour analysis and exploratory data analysis.
-- Classification model to identify possible churn.
-- Evaluation using suitable classification metrics.
+### 02 · 📉 Customer Churn Prediction
+<img src="assets/visual-09.svg" width="100%" alt="Classification project visual"/>
+**Classification · Customer Analytics**
+- Explore customer tenure, services and account patterns.
+- Prepare features and compare classification models.
+- Evaluate precision, recall, F1-score and ROC-AUC where appropriate.
+- Identify signals associated with customer churn.
 
-### 3. 🎬 Movie Recommendation System
-**Python · TMDB Dataset · Recommendation Algorithms**
-- Movie data preparation and similarity analysis.
-- Recommendation logic for movie discovery.
-- Data-driven recommendations.
+### 03 · 🎬 Movie Recommendation System
+<img src="assets/visual-13.svg" width="100%" alt="Recommendation system visual"/>
+**Recommendation Systems · TMDB**
+- Clean and explore movie metadata.
+- Experiment with content similarity and recommendation ranking.
+- Build a simple movie discovery experience.
+- Evaluate recommendation relevance with sample cases.
 
-### 4. 🌿 Plant Disease Detection
-**Python · CNN · TensorFlow · Keras**
-- Image preprocessing and classification.
-- Convolutional Neural Network experimentation.
-- Plant image disease-recognition project.
+### 04 · 🌿 Plant Disease Detection
+<img src="assets/visual-16.svg" width="100%" alt="Computer vision project visual"/>
+**CNN · TensorFlow · Image Classification**
+- Prepare and inspect labeled plant images.
+- Train and evaluate a CNN image classifier.
+- Review class-level performance and common errors.
+- Explore an application interface for image predictions.
 
-### 5. 😊 Facial Emotion Recognition
-**Python · FER-2013 · OpenCV · CNN · Flask**
-- Facial image preprocessing.
-- Emotion classification experimentation.
-- Flask application interface.
+### 05 · 😊 Facial Emotion Recognition
+<img src="assets/visual-15.svg" width="100%" alt="Facial emotion recognition visual"/>
+**FER-2013 · OpenCV · Deep Learning**
+- Prepare facial image data and labels.
+- Experiment with CNN-based emotion classification.
+- Analyze confusion between emotion classes.
+- Explore an OpenCV and Flask application workflow.
 
-### 6. 📊 Sales Analytics Dashboard
-**Python · Pandas · Plotly · Matplotlib**
-- Sales data analysis and KPI exploration.
-- Interactive charts and business insights.
-- Data visualization dashboard.
+### 06 · 📊 Sales Analytics Dashboard
+<img src="assets/visual-20.svg" width="100%" alt="Sales analytics dashboard visual"/>
+**EDA · KPI Analysis · Plotly**
+- Explore revenue, orders, products and time trends.
+- Define clear business KPIs.
+- Create interactive charts and filters.
+- Communicate actionable patterns from sales data.
 
 ---
 
-## 📊 GitHub Statistics
+## 🧠 Topics I Explore
 
 <div align="center">
+<img src="assets/visual-06.svg" width="48%" alt="Statistics"/>
+<img src="assets/visual-07.svg" width="48%" alt="Feature engineering"/>
+<img src="assets/visual-10.svg" width="48%" alt="Clustering"/>
+<img src="assets/visual-11.svg" width="48%" alt="Model evaluation"/>
+<img src="assets/visual-12.svg" width="48%" alt="Time series"/>
+<img src="assets/visual-14.svg" width="48%" alt="Natural language processing"/>
+<img src="assets/visual-17.svg" width="48%" alt="Neural networks"/>
+<img src="assets/visual-19.svg" width="48%" alt="Data engineering"/>
+<img src="assets/visual-21.svg" width="48%" alt="Business analytics"/>
+<img src="assets/visual-22.svg" width="48%" alt="Experimentation"/>
+<img src="assets/visual-23.svg" width="48%" alt="Model deployment"/>
+<img src="assets/visual-24.svg" width="48%" alt="Continuous learning"/>
+</div>
 
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rohit-profile&show_icons=true&hide_border=true&bg_color=0D1117&title_color=BB86FC&icon_color=00BFFF&text_color=FFFFFF" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohit-profile&layout=compact&hide_border=true&bg_color=0D1117&title_color=BB86FC&text_color=FFFFFF" alt="Most used languages"/>
-
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohit-profile&layout=compact&hide_border=true&bg_color=0D1117&title_color=BB86FC&text_color=FFFFFF" alt="Top languages"/>
 <br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=rohit-profile&theme=tokyonight&hide_border=true&background=0D1117&ring=BB86FC&fire=00BFFF&currStreakLabel=FFFFFF" alt="GitHub contribution streak"/>
-
+<img width="75%" src="https://streak-stats.demolab.com?user=rohit-profile&theme=tokyonight&hide_border=true&background=0D1117&ring=BB86FC&fire=00BFFF&currStreakLabel=FFFFFF" alt="GitHub streak"/>
 </div>
 
 ---
 
 ## 🐍 Contribution Snake
 
-The snake animation appears after you add the included GitHub Actions workflow and run it once. Until then, this image may not exist yet.
+This animation is generated by the GitHub Actions workflow included in this package. It appears after the first successful workflow run.
 
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohit-profile/rohit-profile/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rohit-profile/rohit-profile/output/github-contribution-grid-snake.svg"/>
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/rohit-profile/rohit-profile/output/github-contribution-grid-snake.svg"/>
-</picture>
+<img src="https://raw.githubusercontent.com/rohit-profile/rohit-profile/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
 </div>
 
 ---
 
-## 🎯 Learning Goals
+## 📚 Learning Roadmap
 
-- Advanced Python, SQL and statistics
-- Machine Learning algorithms and model evaluation
-- Deep Learning and Computer Vision
-- Data storytelling and visualization
-- Model deployment and MLOps fundamentals
+- [x] Python and core data analysis practice
+- [x] Introductory machine learning project work
+- [ ] Advanced SQL and query optimization
+- [ ] Statistics, experimentation and model interpretation
+- [ ] Deep learning and computer vision practice
+- [ ] Model deployment, Docker and MLOps foundations
+- [ ] End-to-end projects with clear documentation
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Connect
 
 <div align="center">
+<a href="https://github.com/rohit-profile"><img src="https://img.shields.io/badge/GitHub-rohit--profile-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
 
-<a href="https://github.com/rohit-profile">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+<!-- Add your verified LinkedIn profile and professional email here when ready. -->
 
-<!-- Replace the placeholder below with your actual LinkedIn profile URL. -->
-<!-- <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> -->
+**Thanks for visiting! Let's learn, build and turn data into impact.**
 
-<br/><br/>
-
-**Thanks for visiting my profile! Let's learn, build and grow together.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:0077B6,50:5A189A,100:080612&section=footer" width="100%" alt="Footer banner"/>
-
+<img src="assets/visual-01.svg" width="100%" alt="Data science footer"/>
 </div>

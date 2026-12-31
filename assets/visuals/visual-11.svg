@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="MODEL EVALUATION">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080612"/><stop offset=".55" stop-color="#19052e"/><stop offset="1" stop-color="#061b35"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#4361EE" stop-opacity=".35"/><stop offset="1" stop-color="#4361EE" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1000" height="320" rx="24" fill="url(#bg)"/>
+<circle cx="780" cy="160" r="230" fill="url(#glow)"/>
+<path d="M0 280 Q250 210 470 290 T1000 250" fill="none" stroke="#4361EE" stroke-opacity=".25" stroke-width="2"/>
+<text x="70" y="135" fill="#ffffff" font-family="Arial,sans-serif" font-size="39" font-weight="700">MODEL EVALUATION</text>
+<text x="72" y="180" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="20">Validate beyond accuracy</text>
+<rect x="72" y="215" width="115" height="5" rx="3" fill="#4361EE"/>
+<path d="M610 250 V95 M610 250 H900" stroke="#64748b" stroke-width="3" opacity=".7"/>
+<path d="M650 220 A100 100 0 0 1 850 220" fill="none" stroke="#4361EE" stroke-width="18" stroke-linecap="round"/>
+<path d="M750 220 L815 135" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+</svg>

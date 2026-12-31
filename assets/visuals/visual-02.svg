@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="PYTHON">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080612"/><stop offset=".55" stop-color="#19052e"/><stop offset="1" stop-color="#061b35"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#00B4D8" stop-opacity=".35"/><stop offset="1" stop-color="#00B4D8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1000" height="320" rx="24" fill="url(#bg)"/>
+<circle cx="780" cy="160" r="230" fill="url(#glow)"/>
+<path d="M0 280 Q250 210 470 290 T1000 250" fill="none" stroke="#00B4D8" stroke-opacity=".25" stroke-width="2"/>
+<text x="70" y="135" fill="#ffffff" font-family="Arial,sans-serif" font-size="39" font-weight="700">PYTHON</text>
+<text x="72" y="180" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="20">Clean code. Useful analysis.</text>
+<rect x="72" y="215" width="115" height="5" rx="3" fill="#00B4D8"/>
+<path d="M700 120 L650 165 L700 210 M800 120 L850 165 L800 210 M775 105 L730 225" fill="none" stroke="#00B4D8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
